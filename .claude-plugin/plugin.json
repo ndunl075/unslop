@@ -1,0 +1,9 @@
+{
+  "name": "unslop",
+  "description": "Audit and redesign UIs that look AI-generated so they look designed by a person with taste.",
+  "version": "1.0.0",
+  "author": { "name": "ndunl075" },
+  "repository": "https://github.com/ndunl075/unslop",
+  "license": "MIT",
+  "keywords": ["design", "ui", "frontend", "ai-slop", "skill"]
+}

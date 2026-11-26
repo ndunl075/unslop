@@ -1,0 +1,14 @@
+{
+  "name": "ndunl075",
+  "description": "The unslop skill for Claude Code.",
+  "owner": {
+    "name": "ndunl075"
+  },
+  "plugins": [
+    {
+      "name": "unslop",
+      "source": "./",
+      "description": "Audit and redesign UIs that look AI-generated so they look designed by a person with taste."
+    }
+  ]
+}
